@@ -1,0 +1,1116 @@
+{
+ "budget": {
+  "first_load_mb": 0.87,
+  "total_mb": 13.19,
+  "boot_mb": 0.65
+ },
+ "summary": [
+  {
+   "atlas": "mascot",
+   "frames": 48,
+   "expected": 48,
+   "pages": 1,
+   "kb": 526,
+   "issues": 6
+  },
+  {
+   "atlas": "ghost",
+   "frames": 30,
+   "expected": 30,
+   "pages": 1,
+   "kb": 228,
+   "issues": 2
+  },
+  {
+   "atlas": "goblin",
+   "frames": 30,
+   "expected": 30,
+   "pages": 1,
+   "kb": 365,
+   "issues": 1
+  },
+  {
+   "atlas": "bear",
+   "frames": 30,
+   "expected": 30,
+   "pages": 1,
+   "kb": 463,
+   "issues": 2
+  },
+  {
+   "atlas": "phantom",
+   "frames": 36,
+   "expected": 36,
+   "pages": 1,
+   "kb": 494,
+   "issues": 4
+  },
+  {
+   "atlas": "mine",
+   "frames": 18,
+   "expected": 18,
+   "pages": 1,
+   "kb": 79,
+   "issues": 2
+  },
+  {
+   "atlas": "boss_king",
+   "frames": 42,
+   "expected": 42,
+   "pages": 2,
+   "kb": 1622,
+   "issues": 11
+  },
+  {
+   "atlas": "obstacles",
+   "frames": 42,
+   "expected": 42,
+   "pages": 1,
+   "kb": 182,
+   "issues": 11
+  },
+  {
+   "atlas": "pickups",
+   "frames": 42,
+   "expected": 42,
+   "pages": 1,
+   "kb": 83,
+   "issues": 2
+  },
+  {
+   "atlas": "fx_combat",
+   "frames": 48,
+   "expected": 48,
+   "pages": 1,
+   "kb": 667,
+   "issues": 11
+  },
+  {
+   "atlas": "fx_status",
+   "frames": 72,
+   "expected": 72,
+   "pages": 3,
+   "kb": 879,
+   "issues": 25
+  },
+  {
+   "atlas": "ground",
+   "frames": 9,
+   "expected": null,
+   "pages": 1,
+   "kb": 382,
+   "issues": 0
+  },
+  {
+   "atlas": "props",
+   "frames": 16,
+   "expected": null,
+   "pages": 1,
+   "kb": 144,
+   "issues": 0
+  },
+  {
+   "atlas": "ui_hud",
+   "frames": 26,
+   "expected": null,
+   "pages": 1,
+   "kb": 827,
+   "issues": 0
+  },
+  {
+   "atlas": "ui_menu",
+   "frames": 42,
+   "expected": null,
+   "pages": 1,
+   "kb": 820,
+   "issues": 0
+  },
+  {
+   "atlas": "ui_panels",
+   "frames": 24,
+   "expected": null,
+   "pages": 1,
+   "kb": 854,
+   "issues": 1
+  },
+  {
+   "atlas": "icons",
+   "frames": 48,
+   "expected": null,
+   "pages": 1,
+   "kb": 1174,
+   "issues": 0
+  },
+  {
+   "atlas": "banners",
+   "frames": 14,
+   "expected": null,
+   "pages": 1,
+   "kb": 886,
+   "issues": 0
+  },
+  {
+   "atlas": "logos",
+   "frames": 2,
+   "expected": null,
+   "pages": 1,
+   "kb": 262,
+   "issues": 0
+  },
+  {
+   "atlas": "avatars",
+   "frames": 6,
+   "expected": null,
+   "pages": 1,
+   "kb": 71,
+   "issues": 0
+  },
+  {
+   "atlas": "pack_boot",
+   "frames": 39,
+   "expected": null,
+   "pages": 1,
+   "kb": 661,
+   "issues": 0
+  }
+ ],
+ "issues": [
+  "mascot: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "mascot.idle: loop jitter 14.5 px",
+  "mascot.run: loop jitter 9.1 px",
+  "mascot.hit: height varies 8% (check; may be intended motion)",
+  "mascot.defeated: height varies 10% (check; may be intended motion)",
+  "mascot.victory: loop jitter 28.3 px",
+  "ghost: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "ghost.float: loop jitter 8.3 px",
+  "goblin: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "bear: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "bear.ko: height varies 11% (check; may be intended motion)",
+  "phantom: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "phantom.teleport_out: height varies 10% (check; may be intended motion)",
+  "phantom.teleport_in: height varies 11% (check; may be intended motion)",
+  "phantom.ko: height varies 11% (check; may be intended motion)",
+  "mine: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "mine.destroyed: height varies 8% (check; may be intended motion)",
+  "boss_king: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x4",
+  "boss_king.idle: REGENERATE - enlarged 2.2x from source (152 px tall). Ask ChatGPT for this one animation per image, frames at least 340 px tall, wide margins, no grid lines",
+  "boss_king.walk: loop jitter 7.2 px",
+  "boss_king.walk: REGENERATE - enlarged 2.2x from source (146 px tall). Ask ChatGPT for this one animation per image, frames at least 325 px tall, wide margins, no grid lines",
+  "boss_king.slam: height varies 8% (check; may be intended motion)",
+  "boss_king.slam: REGENERATE - enlarged 2.2x from source (129 px tall). Ask ChatGPT for this one animation per image, frames at least 288 px tall, wide margins, no grid lines",
+  "boss_king.carpet_throw: REGENERATE - enlarged 2.2x from source (132 px tall). Ask ChatGPT for this one animation per image, frames at least 293 px tall, wide margins, no grid lines",
+  "boss_king.charge: loop jitter 9.8 px",
+  "boss_king.charge: REGENERATE - enlarged 2.2x from source (122 px tall). Ask ChatGPT for this one animation per image, frames at least 273 px tall, wide margins, no grid lines",
+  "boss_king.hit: REGENERATE - enlarged 2.2x from source (138 px tall). Ask ChatGPT for this one animation per image, frames at least 308 px tall, wide margins, no grid lines",
+  "boss_king.defeat: REGENERATE - enlarged 2.2x from source (142 px tall). Ask ChatGPT for this one animation per image, frames at least 317 px tall, wide margins, no grid lines",
+  "obstacles: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "obstacles.barrier: height varies 8% (check; may be intended motion)",
+  "obstacles.barrier: frames [0, 1, 2, 3, 4, 5] touch/cross their cell border (reassigned by centroid)",
+  "obstacles.crate: height varies 10% (check; may be intended motion)",
+  "obstacles.crate: frames [0, 1, 2, 3, 4, 5] touch/cross their cell border (reassigned by centroid)",
+  "obstacles.barrel: frames [0, 1, 2, 3, 4, 5] touch/cross their cell border (reassigned by centroid)",
+  "obstacles.sign: height varies 15% (check; may be intended motion)",
+  "obstacles.sign: loop jitter 19.7 px",
+  "obstacles.sign: frames [0, 1, 2, 3, 4, 5] touch/cross their cell border (reassigned by centroid)",
+  "obstacles.spikes: height varies 23% (check; may be intended motion)",
+  "obstacles.spikes: frames [0, 5] touch/cross their cell border (reassigned by centroid)",
+  "pickups: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "pickups.mystery: height varies 12% (check; may be intended motion)",
+  "fx_combat: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x2",
+  "fx_combat.impact: height varies 20% (check; may be intended motion)",
+  "fx_combat.shockwave: height varies 16% (check; may be intended motion)",
+  "fx_combat.shockwave: REGENERATE - enlarged 3.2x from source (117 px tall). Ask ChatGPT for this one animation per image, frames at least 380 px tall, wide margins, no grid lines",
+  "fx_combat.ko_popup: height varies 22% (check; may be intended motion)",
+  "fx_combat.hit_spark: height varies 27% (check; may be intended motion)",
+  "fx_combat.hit_spark: frames [3] touch/cross their cell border (reassigned by centroid)",
+  "fx_combat.poof: height varies 19% (check; may be intended motion)",
+  "fx_combat.poof: frames [4] touch/cross their cell border (reassigned by centroid)",
+  "fx_combat.explosion: height varies 12% (check; may be intended motion)",
+  "fx_combat.explosion: REGENERATE - enlarged 2.0x from source (118 px tall). Ask ChatGPT for this one animation per image, frames at least 239 px tall, wide margins, no grid lines",
+  "fx_status: WARNING Real-ESRGAN unavailable, used Lanczos + unsharp x4",
+  "fx_status.magnet: height varies 9% (check; may be intended motion)",
+  "fx_status.magnet: loop jitter 86.7 px",
+  "fx_status.magnet: REGENERATE - enlarged 5.9x from source (88 px tall). Ask ChatGPT for this one animation per image, frames at least 520 px tall, wide margins, no grid lines",
+  "fx_status.shield: loop jitter 36.2 px",
+  "fx_status.shield: frames [0] touch/cross their cell border (reassigned by centroid)",
+  "fx_status.shield: REGENERATE - enlarged 2.1x from source (98 px tall). Ask ChatGPT for this one animation per image, frames at least 199 px tall, wide margins, no grid lines",
+  "fx_status.shield_break: height varies 8% (check; may be intended motion)",
+  "fx_status.shield_break: REGENERATE - enlarged 2.4x from source (92 px tall). Ask ChatGPT for this one animation per image, frames at least 220 px tall, wide margins, no grid lines",
+  "fx_status.speed: height varies 13% (check; may be intended motion)",
+  "fx_status.speed: loop jitter 16.0 px",
+  "fx_status.speed: frames [0] touch/cross their cell border (reassigned by centroid)",
+  "fx_status.speed: REGENERATE - enlarged 1.9x from source (78 px tall). Ask ChatGPT for this one animation per image, frames at least 150 px tall, wide margins, no grid lines",
+  "fx_status.glove_flame: height varies 9% (check; may be intended motion)",
+  "fx_status.glove_flame: loop jitter 31.7 px",
+  "fx_status.glove_flame: frames [0] touch/cross their cell border (reassigned by centroid)",
+  "fx_status.glove_flame: REGENERATE - enlarged 1.4x from source (78 px tall). Ask ChatGPT for this one animation per image, frames at least 110 px tall, wide margins, no grid lines",
+  "fx_status.life_burst: height varies 20% (check; may be intended motion)",
+  "fx_status.life_burst: REGENERATE - enlarged 2.0x from source (74 px tall). Ask ChatGPT for this one animation per image, frames at least 150 px tall, wide margins, no grid lines",
+  "fx_status.run_dust: height varies 10% (check; may be intended motion)",
+  "fx_status.jump_dust: frames [0] touch/cross their cell border (reassigned by centroid)",
+  "fx_status.landing: height varies 17% (check; may be intended motion)",
+  "fx_status.glitch: height varies 14% (check; may be intended motion)",
+  "fx_status.glitch: REGENERATE - enlarged 2.4x from source (66 px tall). Ask ChatGPT for this one animation per image, frames at least 160 px tall, wide margins, no grid lines",
+  "fx_status.confetti: REGENERATE - enlarged 3.2x from source (82 px tall). Ask ChatGPT for this one animation per image, frames at least 260 px tall, wide margins, no grid lines",
+  "ui_panels: no free-standing pause_badge in the art; cropped it from the top of pause_panel"
+ ],
+ "rows": {
+  "mascot": [
+   {
+    "row": "idle",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.008,
+    "jitter": 14.5,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 122,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "run",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.01,
+    "jitter": 9.1,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 113,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "jump",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.07,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 102,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "punch",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.03,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 114,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "power_punch",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.023,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 112,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.081,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 110,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "defeated",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.096,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 106,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "victory",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.056,
+    "jitter": 28.3,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 119,
+    "scale_from_source": 1.23
+   }
+  ],
+  "ghost": [
+   {
+    "row": "float",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.034,
+    "jitter": 8.3,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 157,
+    "scale_from_source": 0.83
+   },
+   {
+    "row": "swoop",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.079,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 144,
+    "scale_from_source": 0.83
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.05,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 155,
+    "scale_from_source": 0.83
+   },
+   {
+    "row": "ko",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.063,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 150,
+    "scale_from_source": 0.83
+   },
+   {
+    "row": "taunt",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.023,
+    "jitter": 5.8,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 165,
+    "scale_from_source": 0.83
+   }
+  ],
+  "goblin": [
+   {
+    "row": "run",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.009,
+    "jitter": 1.9,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 178,
+    "scale_from_source": 0.81
+   },
+   {
+    "row": "attack",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.079,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 176,
+    "scale_from_source": 0.81
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.024,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 175,
+    "scale_from_source": 0.81
+   },
+   {
+    "row": "ko",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.068,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 2,
+    "source_h": 170,
+    "scale_from_source": 0.81
+   },
+   {
+    "row": "taunt",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.01,
+    "jitter": 5.5,
+    "crossed": [],
+    "fringe_px": 1,
+    "source_h": 189,
+    "scale_from_source": 0.81
+   }
+  ],
+  "bear": [
+   {
+    "row": "run",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.024,
+    "jitter": 4.1,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 184,
+    "scale_from_source": 1.03
+   },
+   {
+    "row": "attack",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.026,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 186,
+    "scale_from_source": 1.03
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.025,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 184,
+    "scale_from_source": 1.03
+   },
+   {
+    "row": "ko",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.107,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 180,
+    "scale_from_source": 1.03
+   },
+   {
+    "row": "taunt",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.009,
+    "jitter": 5.3,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 192,
+    "scale_from_source": 1.03
+   }
+  ],
+  "phantom": [
+   {
+    "row": "run",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.025,
+    "jitter": 2.4,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 155,
+    "scale_from_source": 1.06
+   },
+   {
+    "row": "teleport_out",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.095,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 140,
+    "scale_from_source": 1.06
+   },
+   {
+    "row": "teleport_in",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.106,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 142,
+    "scale_from_source": 1.06
+   },
+   {
+    "row": "attack",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.006,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 151,
+    "scale_from_source": 1.06
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.039,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 148,
+    "scale_from_source": 1.06
+   },
+   {
+    "row": "ko",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.11,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 156,
+    "scale_from_source": 1.06
+   }
+  ],
+  "mine": [
+   {
+    "row": "roll",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.013,
+    "jitter": 1.0,
+    "crossed": [],
+    "fringe_px": 2,
+    "source_h": 203,
+    "scale_from_source": 0.39
+   },
+   {
+    "row": "warning",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.062,
+    "jitter": 0.3,
+    "crossed": [],
+    "fringe_px": 1,
+    "source_h": 224,
+    "scale_from_source": 0.39
+   },
+   {
+    "row": "destroyed",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.08,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 2,
+    "source_h": 186,
+    "scale_from_source": 0.39
+   }
+  ],
+  "boss_king": [
+   {
+    "row": "idle",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.003,
+    "jitter": 1.5,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 152,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "walk",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.008,
+    "jitter": 7.2,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 146,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "slam",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.08,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 129,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "carpet_throw",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.005,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 132,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "charge",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.009,
+    "jitter": 9.8,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 122,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "hit",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.01,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 138,
+    "scale_from_source": 2.24
+   },
+   {
+    "row": "defeat",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.069,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 142,
+    "scale_from_source": 2.24
+   }
+  ],
+  "obstacles": [
+   {
+    "row": "barrier",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.083,
+    "jitter": null,
+    "crossed": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fringe_px": 6,
+    "source_h": 142,
+    "scale_from_source": 0.6
+   },
+   {
+    "row": "crate",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.098,
+    "jitter": null,
+    "crossed": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fringe_px": 0,
+    "source_h": 131,
+    "scale_from_source": 0.61
+   },
+   {
+    "row": "barrel",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.042,
+    "jitter": null,
+    "crossed": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fringe_px": 0,
+    "source_h": 152,
+    "scale_from_source": 0.59
+   },
+   {
+    "row": "sign",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.146,
+    "jitter": 19.7,
+    "crossed": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fringe_px": 2,
+    "source_h": 136,
+    "scale_from_source": 0.59
+   },
+   {
+    "row": "spikes",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.232,
+    "jitter": 0.5,
+    "crossed": [
+     0,
+     5
+    ],
+    "fringe_px": 0,
+    "source_h": 74,
+    "scale_from_source": 0.61
+   },
+   {
+    "row": "hover",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.075,
+    "jitter": 2.6,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 76,
+    "scale_from_source": 0.53
+   },
+   {
+    "row": "debris",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.043,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 5,
+    "source_h": 104,
+    "scale_from_source": 0.29
+   }
+  ],
+  "pickups": [
+   {
+    "row": "coin",
+    "found": 8,
+    "expected": 8,
+    "height_var": 0.026,
+    "jitter": 1.0,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 138,
+    "scale_from_source": 0.27
+   },
+   {
+    "row": "gem",
+    "found": 8,
+    "expected": 8,
+    "height_var": 0.024,
+    "jitter": 1.2,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 123,
+    "scale_from_source": 0.36
+   },
+   {
+    "row": "powerups",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.036,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 3,
+    "source_h": 147,
+    "scale_from_source": 0.41
+   },
+   {
+    "row": "glove_bob",
+    "found": 8,
+    "expected": 8,
+    "height_var": 0.025,
+    "jitter": 2.9,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 122,
+    "scale_from_source": 0.49
+   },
+   {
+    "row": "mystery",
+    "found": 8,
+    "expected": 8,
+    "height_var": 0.118,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 137,
+    "scale_from_source": 0.51
+   },
+   {
+    "row": "piles",
+    "found": 4,
+    "expected": 4,
+    "height_var": 0.297,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 154,
+    "scale_from_source": 0.39
+   }
+  ],
+  "fx_combat": [
+   {
+    "row": "impact",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.201,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 114,
+    "scale_from_source": 1.23
+   },
+   {
+    "row": "shockwave",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.156,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 5,
+    "source_h": 117,
+    "scale_from_source": 3.25
+   },
+   {
+    "row": "ko_popup",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.22,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 124,
+    "scale_from_source": 1.05
+   },
+   {
+    "row": "combo",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.033,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 112,
+    "scale_from_source": 0.81
+   },
+   {
+    "row": "dizzy",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.054,
+    "jitter": 3.5,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 81,
+    "scale_from_source": 0.86
+   },
+   {
+    "row": "hit_spark",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.274,
+    "jitter": null,
+    "crossed": [
+     3
+    ],
+    "fringe_px": 0,
+    "source_h": 92,
+    "scale_from_source": 0.87
+   },
+   {
+    "row": "poof",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.193,
+    "jitter": null,
+    "crossed": [
+     4
+    ],
+    "fringe_px": 0,
+    "source_h": 103,
+    "scale_from_source": 1.07
+   },
+   {
+    "row": "explosion",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.116,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 34,
+    "source_h": 118,
+    "scale_from_source": 2.04
+   }
+  ],
+  "fx_status": [
+   {
+    "row": "magnet",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.09,
+    "jitter": 86.7,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 88,
+    "scale_from_source": 5.94
+   },
+   {
+    "row": "shield",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.028,
+    "jitter": 36.2,
+    "crossed": [
+     0
+    ],
+    "fringe_px": 0,
+    "source_h": 98,
+    "scale_from_source": 2.05
+   },
+   {
+    "row": "shield_break",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.084,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 92,
+    "scale_from_source": 2.39
+   },
+   {
+    "row": "speed",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.125,
+    "jitter": 16.0,
+    "crossed": [
+     0
+    ],
+    "fringe_px": 0,
+    "source_h": 78,
+    "scale_from_source": 1.92
+   },
+   {
+    "row": "glove_flame",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.09,
+    "jitter": 31.7,
+    "crossed": [
+     0
+    ],
+    "fringe_px": 0,
+    "source_h": 78,
+    "scale_from_source": 1.41
+   },
+   {
+    "row": "life_burst",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.203,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 74,
+    "scale_from_source": 2.02
+   },
+   {
+    "row": "run_dust",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.105,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 1,
+    "source_h": 60,
+    "scale_from_source": 0.84
+   },
+   {
+    "row": "jump_dust",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.051,
+    "jitter": null,
+    "crossed": [
+     0
+    ],
+    "fringe_px": 0,
+    "source_h": 58,
+    "scale_from_source": 1.03
+   },
+   {
+    "row": "landing",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.167,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 57,
+    "scale_from_source": 1.22
+   },
+   {
+    "row": "sparkle",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.077,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 59,
+    "scale_from_source": 0.85
+   },
+   {
+    "row": "glitch",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.139,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 66,
+    "scale_from_source": 2.43
+   },
+   {
+    "row": "confetti",
+    "found": 6,
+    "expected": 6,
+    "height_var": 0.035,
+    "jitter": null,
+    "crossed": [],
+    "fringe_px": 0,
+    "source_h": 82,
+    "scale_from_source": 3.15
+   }
+  ]
+ }
+}

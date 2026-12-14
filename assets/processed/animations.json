@@ -1,0 +1,2876 @@
+{
+ "mascot": {
+  "anims": {
+   "mascot.idle": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "idle_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "idle_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "idle_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "idle_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "idle_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "idle_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.run": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "run_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "run_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "run_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "run_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "run_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "run_05"
+     }
+    ],
+    "fps": 14,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.jump": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "jump_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "jump_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "jump_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "jump_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "jump_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "jump_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.punch": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "punch_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "punch_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "punch_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "punch_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "punch_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "punch_05"
+     }
+    ],
+    "fps": 18,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.power_punch": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "power_punch_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "power_punch_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "power_punch_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "power_punch_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "power_punch_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "power_punch_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.hit": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "hit_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "hit_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "hit_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "hit_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "hit_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.defeated": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "defeated_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "defeated_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "defeated_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "defeated_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "defeated_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "defeated_05"
+     }
+    ],
+    "fps": 8,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   },
+   "mascot.victory": {
+    "frames": [
+     {
+      "key": "mascot",
+      "frame": "victory_00"
+     },
+     {
+      "key": "mascot",
+      "frame": "victory_01"
+     },
+     {
+      "key": "mascot",
+      "frame": "victory_02"
+     },
+     {
+      "key": "mascot",
+      "frame": "victory_03"
+     },
+     {
+      "key": "mascot",
+      "frame": "victory_04"
+     },
+     {
+      "key": "mascot",
+      "frame": "victory_05"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     300,
+     184
+    ]
+   }
+  },
+  "targetHeight": 150,
+  "pivot": "feet",
+  "facing": "right"
+ },
+ "ghost": {
+  "anims": {
+   "ghost.float": {
+    "frames": [
+     {
+      "key": "ghost",
+      "frame": "float_00"
+     },
+     {
+      "key": "ghost",
+      "frame": "float_01"
+     },
+     {
+      "key": "ghost",
+      "frame": "float_02"
+     },
+     {
+      "key": "ghost",
+      "frame": "float_03"
+     },
+     {
+      "key": "ghost",
+      "frame": "float_04"
+     },
+     {
+      "key": "ghost",
+      "frame": "float_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     208,
+     168
+    ]
+   },
+   "ghost.swoop": {
+    "frames": [
+     {
+      "key": "ghost",
+      "frame": "swoop_00"
+     },
+     {
+      "key": "ghost",
+      "frame": "swoop_01"
+     },
+     {
+      "key": "ghost",
+      "frame": "swoop_02"
+     },
+     {
+      "key": "ghost",
+      "frame": "swoop_03"
+     },
+     {
+      "key": "ghost",
+      "frame": "swoop_04"
+     },
+     {
+      "key": "ghost",
+      "frame": "swoop_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     208,
+     168
+    ]
+   },
+   "ghost.hit": {
+    "frames": [
+     {
+      "key": "ghost",
+      "frame": "hit_00"
+     },
+     {
+      "key": "ghost",
+      "frame": "hit_01"
+     },
+     {
+      "key": "ghost",
+      "frame": "hit_02"
+     },
+     {
+      "key": "ghost",
+      "frame": "hit_03"
+     },
+     {
+      "key": "ghost",
+      "frame": "hit_04"
+     },
+     {
+      "key": "ghost",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     208,
+     168
+    ]
+   },
+   "ghost.ko": {
+    "frames": [
+     {
+      "key": "ghost",
+      "frame": "ko_00"
+     },
+     {
+      "key": "ghost",
+      "frame": "ko_01"
+     },
+     {
+      "key": "ghost",
+      "frame": "ko_02"
+     },
+     {
+      "key": "ghost",
+      "frame": "ko_03"
+     },
+     {
+      "key": "ghost",
+      "frame": "ko_04"
+     },
+     {
+      "key": "ghost",
+      "frame": "ko_05"
+     }
+    ],
+    "fps": 10,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     208,
+     168
+    ]
+   },
+   "ghost.taunt": {
+    "frames": [
+     {
+      "key": "ghost",
+      "frame": "taunt_00"
+     },
+     {
+      "key": "ghost",
+      "frame": "taunt_01"
+     },
+     {
+      "key": "ghost",
+      "frame": "taunt_02"
+     },
+     {
+      "key": "ghost",
+      "frame": "taunt_03"
+     },
+     {
+      "key": "ghost",
+      "frame": "taunt_04"
+     },
+     {
+      "key": "ghost",
+      "frame": "taunt_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     208,
+     168
+    ]
+   }
+  },
+  "targetHeight": 130,
+  "pivot": "center",
+  "facing": "left"
+ },
+ "goblin": {
+  "anims": {
+   "goblin.run": {
+    "frames": [
+     {
+      "key": "goblin",
+      "frame": "run_00"
+     },
+     {
+      "key": "goblin",
+      "frame": "run_01"
+     },
+     {
+      "key": "goblin",
+      "frame": "run_02"
+     },
+     {
+      "key": "goblin",
+      "frame": "run_03"
+     },
+     {
+      "key": "goblin",
+      "frame": "run_04"
+     },
+     {
+      "key": "goblin",
+      "frame": "run_05"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9602
+    },
+    "frameSize": [
+     208,
+     176
+    ]
+   },
+   "goblin.attack": {
+    "frames": [
+     {
+      "key": "goblin",
+      "frame": "attack_00"
+     },
+     {
+      "key": "goblin",
+      "frame": "attack_01"
+     },
+     {
+      "key": "goblin",
+      "frame": "attack_02"
+     },
+     {
+      "key": "goblin",
+      "frame": "attack_03"
+     },
+     {
+      "key": "goblin",
+      "frame": "attack_04"
+     },
+     {
+      "key": "goblin",
+      "frame": "attack_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9602
+    },
+    "frameSize": [
+     208,
+     176
+    ]
+   },
+   "goblin.hit": {
+    "frames": [
+     {
+      "key": "goblin",
+      "frame": "hit_00"
+     },
+     {
+      "key": "goblin",
+      "frame": "hit_01"
+     },
+     {
+      "key": "goblin",
+      "frame": "hit_02"
+     },
+     {
+      "key": "goblin",
+      "frame": "hit_03"
+     },
+     {
+      "key": "goblin",
+      "frame": "hit_04"
+     },
+     {
+      "key": "goblin",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9602
+    },
+    "frameSize": [
+     208,
+     176
+    ]
+   },
+   "goblin.ko": {
+    "frames": [
+     {
+      "key": "goblin",
+      "frame": "ko_00"
+     },
+     {
+      "key": "goblin",
+      "frame": "ko_01"
+     },
+     {
+      "key": "goblin",
+      "frame": "ko_02"
+     },
+     {
+      "key": "goblin",
+      "frame": "ko_03"
+     },
+     {
+      "key": "goblin",
+      "frame": "ko_04"
+     },
+     {
+      "key": "goblin",
+      "frame": "ko_05"
+     }
+    ],
+    "fps": 10,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9602
+    },
+    "frameSize": [
+     208,
+     176
+    ]
+   },
+   "goblin.taunt": {
+    "frames": [
+     {
+      "key": "goblin",
+      "frame": "taunt_00"
+     },
+     {
+      "key": "goblin",
+      "frame": "taunt_01"
+     },
+     {
+      "key": "goblin",
+      "frame": "taunt_02"
+     },
+     {
+      "key": "goblin",
+      "frame": "taunt_03"
+     },
+     {
+      "key": "goblin",
+      "frame": "taunt_04"
+     },
+     {
+      "key": "goblin",
+      "frame": "taunt_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9602
+    },
+    "frameSize": [
+     208,
+     176
+    ]
+   }
+  },
+  "targetHeight": 145,
+  "pivot": "feet",
+  "facing": "left"
+ },
+ "bear": {
+  "anims": {
+   "bear.run": {
+    "frames": [
+     {
+      "key": "bear",
+      "frame": "run_00"
+     },
+     {
+      "key": "bear",
+      "frame": "run_01"
+     },
+     {
+      "key": "bear",
+      "frame": "run_02"
+     },
+     {
+      "key": "bear",
+      "frame": "run_03"
+     },
+     {
+      "key": "bear",
+      "frame": "run_04"
+     },
+     {
+      "key": "bear",
+      "frame": "run_05"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9623
+    },
+    "frameSize": [
+     268,
+     212
+    ]
+   },
+   "bear.attack": {
+    "frames": [
+     {
+      "key": "bear",
+      "frame": "attack_00"
+     },
+     {
+      "key": "bear",
+      "frame": "attack_01"
+     },
+     {
+      "key": "bear",
+      "frame": "attack_02"
+     },
+     {
+      "key": "bear",
+      "frame": "attack_03"
+     },
+     {
+      "key": "bear",
+      "frame": "attack_04"
+     },
+     {
+      "key": "bear",
+      "frame": "attack_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9623
+    },
+    "frameSize": [
+     268,
+     212
+    ]
+   },
+   "bear.hit": {
+    "frames": [
+     {
+      "key": "bear",
+      "frame": "hit_00"
+     },
+     {
+      "key": "bear",
+      "frame": "hit_01"
+     },
+     {
+      "key": "bear",
+      "frame": "hit_02"
+     },
+     {
+      "key": "bear",
+      "frame": "hit_03"
+     },
+     {
+      "key": "bear",
+      "frame": "hit_04"
+     },
+     {
+      "key": "bear",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9623
+    },
+    "frameSize": [
+     268,
+     212
+    ]
+   },
+   "bear.ko": {
+    "frames": [
+     {
+      "key": "bear",
+      "frame": "ko_00"
+     },
+     {
+      "key": "bear",
+      "frame": "ko_01"
+     },
+     {
+      "key": "bear",
+      "frame": "ko_02"
+     },
+     {
+      "key": "bear",
+      "frame": "ko_03"
+     },
+     {
+      "key": "bear",
+      "frame": "ko_04"
+     },
+     {
+      "key": "bear",
+      "frame": "ko_05"
+     }
+    ],
+    "fps": 10,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9623
+    },
+    "frameSize": [
+     268,
+     212
+    ]
+   },
+   "bear.taunt": {
+    "frames": [
+     {
+      "key": "bear",
+      "frame": "taunt_00"
+     },
+     {
+      "key": "bear",
+      "frame": "taunt_01"
+     },
+     {
+      "key": "bear",
+      "frame": "taunt_02"
+     },
+     {
+      "key": "bear",
+      "frame": "taunt_03"
+     },
+     {
+      "key": "bear",
+      "frame": "taunt_04"
+     },
+     {
+      "key": "bear",
+      "frame": "taunt_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9623
+    },
+    "frameSize": [
+     268,
+     212
+    ]
+   }
+  },
+  "targetHeight": 190,
+  "pivot": "feet",
+  "facing": "left"
+ },
+ "phantom": {
+  "anims": {
+   "phantom.run": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "run_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "run_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "run_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "run_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "run_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "run_05"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   },
+   "phantom.teleport_out": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "teleport_out_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_out_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_out_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_out_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_out_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_out_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   },
+   "phantom.teleport_in": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "teleport_in_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_in_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_in_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_in_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_in_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "teleport_in_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   },
+   "phantom.attack": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "attack_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "attack_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "attack_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "attack_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "attack_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "attack_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   },
+   "phantom.hit": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "hit_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "hit_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "hit_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "hit_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "hit_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   },
+   "phantom.ko": {
+    "frames": [
+     {
+      "key": "phantom",
+      "frame": "ko_00"
+     },
+     {
+      "key": "phantom",
+      "frame": "ko_01"
+     },
+     {
+      "key": "phantom",
+      "frame": "ko_02"
+     },
+     {
+      "key": "phantom",
+      "frame": "ko_03"
+     },
+     {
+      "key": "phantom",
+      "frame": "ko_04"
+     },
+     {
+      "key": "phantom",
+      "frame": "ko_05"
+     }
+    ],
+    "fps": 10,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9375
+    },
+    "frameSize": [
+     272,
+     192
+    ]
+   }
+  },
+  "targetHeight": 165,
+  "pivot": "feet",
+  "facing": "left"
+ },
+ "mine": {
+  "anims": {
+   "mine.roll": {
+    "frames": [
+     {
+      "key": "mine",
+      "frame": "roll_00"
+     },
+     {
+      "key": "mine",
+      "frame": "roll_01"
+     },
+     {
+      "key": "mine",
+      "frame": "roll_02"
+     },
+     {
+      "key": "mine",
+      "frame": "roll_03"
+     },
+     {
+      "key": "mine",
+      "frame": "roll_04"
+     },
+     {
+      "key": "mine",
+      "frame": "roll_05"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9423
+    },
+    "frameSize": [
+     112,
+     104
+    ]
+   },
+   "mine.warning": {
+    "frames": [
+     {
+      "key": "mine",
+      "frame": "warning_00"
+     },
+     {
+      "key": "mine",
+      "frame": "warning_01"
+     },
+     {
+      "key": "mine",
+      "frame": "warning_02"
+     },
+     {
+      "key": "mine",
+      "frame": "warning_03"
+     },
+     {
+      "key": "mine",
+      "frame": "warning_04"
+     },
+     {
+      "key": "mine",
+      "frame": "warning_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9423
+    },
+    "frameSize": [
+     112,
+     104
+    ]
+   },
+   "mine.destroyed": {
+    "frames": [
+     {
+      "key": "mine",
+      "frame": "destroyed_00"
+     },
+     {
+      "key": "mine",
+      "frame": "destroyed_01"
+     },
+     {
+      "key": "mine",
+      "frame": "destroyed_02"
+     },
+     {
+      "key": "mine",
+      "frame": "destroyed_03"
+     },
+     {
+      "key": "mine",
+      "frame": "destroyed_04"
+     },
+     {
+      "key": "mine",
+      "frame": "destroyed_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9423
+    },
+    "frameSize": [
+     112,
+     104
+    ]
+   }
+  },
+  "targetHeight": 80,
+  "pivot": "bottom",
+  "facing": "left"
+ },
+ "boss_king": {
+  "anims": {
+   "boss_king.idle": {
+    "frames": [
+     {
+      "key": "boss_king",
+      "frame": "idle_00"
+     },
+     {
+      "key": "boss_king",
+      "frame": "idle_01"
+     },
+     {
+      "key": "boss_king",
+      "frame": "idle_02"
+     },
+     {
+      "key": "boss_king",
+      "frame": "idle_03"
+     },
+     {
+      "key": "boss_king",
+      "frame": "idle_04"
+     },
+     {
+      "key": "boss_king",
+      "frame": "idle_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.walk": {
+    "frames": [
+     {
+      "key": "boss_king",
+      "frame": "walk_00"
+     },
+     {
+      "key": "boss_king",
+      "frame": "walk_01"
+     },
+     {
+      "key": "boss_king",
+      "frame": "walk_02"
+     },
+     {
+      "key": "boss_king",
+      "frame": "walk_03"
+     },
+     {
+      "key": "boss_king",
+      "frame": "walk_04"
+     },
+     {
+      "key": "boss_king",
+      "frame": "walk_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.slam": {
+    "frames": [
+     {
+      "key": "boss_king",
+      "frame": "slam_00"
+     },
+     {
+      "key": "boss_king",
+      "frame": "slam_01"
+     },
+     {
+      "key": "boss_king",
+      "frame": "slam_02"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "slam_03"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "slam_04"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "slam_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.carpet_throw": {
+    "frames": [
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_00"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_01"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_02"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_03"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_04"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "carpet_throw_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.charge": {
+    "frames": [
+     {
+      "key": "boss_king__1",
+      "frame": "charge_00"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "charge_01"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "charge_02"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "charge_03"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "charge_04"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "charge_05"
+     }
+    ],
+    "fps": 14,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.hit": {
+    "frames": [
+     {
+      "key": "boss_king",
+      "frame": "hit_00"
+     },
+     {
+      "key": "boss_king",
+      "frame": "hit_01"
+     },
+     {
+      "key": "boss_king",
+      "frame": "hit_02"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "hit_03"
+     },
+     {
+      "key": "boss_king",
+      "frame": "hit_04"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "hit_05"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   },
+   "boss_king.defeat": {
+    "frames": [
+     {
+      "key": "boss_king",
+      "frame": "defeat_00"
+     },
+     {
+      "key": "boss_king",
+      "frame": "defeat_01"
+     },
+     {
+      "key": "boss_king",
+      "frame": "defeat_02"
+     },
+     {
+      "key": "boss_king",
+      "frame": "defeat_03"
+     },
+     {
+      "key": "boss_king",
+      "frame": "defeat_04"
+     },
+     {
+      "key": "boss_king__1",
+      "frame": "defeat_05"
+     }
+    ],
+    "fps": 8,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9451
+    },
+    "frameSize": [
+     576,
+     364
+    ]
+   }
+  },
+  "targetHeight": 340,
+  "pivot": "feet",
+  "facing": "left"
+ },
+ "obstacles": {
+  "anims": {
+   "obstacles.barrier": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "barrier_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrier_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrier_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrier_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrier_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrier_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.92
+    },
+    "frameSize": [
+     156,
+     100
+    ]
+   },
+   "obstacles.crate": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "crate_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "crate_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "crate_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "crate_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "crate_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "crate_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.913
+    },
+    "frameSize": [
+     144,
+     92
+    ]
+   },
+   "obstacles.barrel": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "barrel_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrel_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrel_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrel_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrel_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "barrel_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.9327
+    },
+    "frameSize": [
+     148,
+     104
+    ]
+   },
+   "obstacles.sign": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "sign_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "sign_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "sign_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "sign_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "sign_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "sign_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.3145
+    },
+    "frameSize": [
+     156,
+     124
+    ]
+   },
+   "obstacles.spikes": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "spikes_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "spikes_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "spikes_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "spikes_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "spikes_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "spikes_05"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.8947
+    },
+    "frameSize": [
+     132,
+     76
+    ]
+   },
+   "obstacles.hover": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "hover_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "hover_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "hover_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "hover_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "hover_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "hover_05"
+     }
+    ],
+    "fps": 8,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.8333
+    },
+    "frameSize": [
+     120,
+     60
+    ]
+   },
+   "obstacles.debris": {
+    "frames": [
+     {
+      "key": "obstacles",
+      "frame": "debris_00"
+     },
+     {
+      "key": "obstacles",
+      "frame": "debris_01"
+     },
+     {
+      "key": "obstacles",
+      "frame": "debris_02"
+     },
+     {
+      "key": "obstacles",
+      "frame": "debris_03"
+     },
+     {
+      "key": "obstacles",
+      "frame": "debris_04"
+     },
+     {
+      "key": "obstacles",
+      "frame": "debris_05"
+     }
+    ],
+    "fps": 1,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.875
+    },
+    "frameSize": [
+     64,
+     40
+    ]
+   }
+  },
+  "targetHeight": {
+   "barrier": 85,
+   "crate": 80,
+   "barrel": 90,
+   "sign": 80,
+   "spikes": 45,
+   "hover": 40,
+   "debris": 30
+  },
+  "pivot": "bottom",
+  "facing": "left"
+ },
+ "pickups": {
+  "anims": {
+   "pickups.coin": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "coin_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_03"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_04"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_05"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_06"
+     },
+     {
+      "key": "pickups",
+      "frame": "coin_07"
+     }
+    ],
+    "fps": 14,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     48,
+     48
+    ]
+   },
+   "pickups.gem": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "gem_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_03"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_04"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_05"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_06"
+     },
+     {
+      "key": "pickups",
+      "frame": "gem_07"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     68,
+     56
+    ]
+   },
+   "pickups.powerups": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "powerups_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "powerups_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "powerups_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "powerups_03"
+     },
+     {
+      "key": "pickups",
+      "frame": "powerups_04"
+     },
+     {
+      "key": "pickups",
+      "frame": "powerups_05"
+     }
+    ],
+    "fps": 1,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     76,
+     72
+    ]
+   },
+   "pickups.glove_bob": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "glove_bob_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_03"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_04"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_05"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_06"
+     },
+     {
+      "key": "pickups",
+      "frame": "glove_bob_07"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     76,
+     80
+    ]
+   },
+   "pickups.mystery": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "mystery_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_03"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_04"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_05"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_06"
+     },
+     {
+      "key": "pickups",
+      "frame": "mystery_07"
+     }
+    ],
+    "fps": 12,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     100,
+     96
+    ]
+   },
+   "pickups.piles": {
+    "frames": [
+     {
+      "key": "pickups",
+      "frame": "piles_00"
+     },
+     {
+      "key": "pickups",
+      "frame": "piles_01"
+     },
+     {
+      "key": "pickups",
+      "frame": "piles_02"
+     },
+     {
+      "key": "pickups",
+      "frame": "piles_03"
+     }
+    ],
+    "fps": 1,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     96,
+     84
+    ]
+   }
+  },
+  "targetHeight": {
+   "coin": 38,
+   "gem": 44,
+   "powerups": 60,
+   "glove_bob": 60,
+   "mystery": 70,
+   "piles": 60
+  },
+  "pivot": "center",
+  "facing": "left"
+ },
+ "fx_combat": {
+  "anims": {
+   "fx_combat.impact": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "impact_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "impact_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "impact_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "impact_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "impact_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "impact_05"
+     }
+    ],
+    "fps": 20,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     268,
+     172
+    ]
+   },
+   "fx_combat.shockwave": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "shockwave_05"
+     }
+    ],
+    "fps": 18,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     816,
+     432
+    ]
+   },
+   "fx_combat.ko_popup": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "ko_popup_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     260,
+     152
+    ]
+   },
+   "fx_combat.combo": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "combo_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "combo_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "combo_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "combo_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "combo_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "combo_05"
+     }
+    ],
+    "fps": 1,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     212,
+     108
+    ]
+   },
+   "fx_combat.dizzy": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "dizzy_05"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     168,
+     88
+    ]
+   },
+   "fx_combat.hit_spark": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "hit_spark_05"
+     }
+    ],
+    "fps": 24,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     232,
+     112
+    ]
+   },
+   "fx_combat.poof": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "poof_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "poof_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "poof_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "poof_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "poof_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "poof_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     268,
+     148
+    ]
+   },
+   "fx_combat.explosion": {
+    "frames": [
+     {
+      "key": "fx_combat",
+      "frame": "explosion_00"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "explosion_01"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "explosion_02"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "explosion_03"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "explosion_04"
+     },
+     {
+      "key": "fx_combat",
+      "frame": "explosion_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     524,
+     280
+    ]
+   }
+  },
+  "targetHeight": {
+   "impact": 140,
+   "shockwave": 380,
+   "ko_popup": 130,
+   "combo": 90,
+   "dizzy": 70,
+   "hit_spark": 80,
+   "poof": 110,
+   "explosion": 240
+  },
+  "pivot": "center",
+  "facing": "left"
+ },
+ "fx_status": {
+  "anims": {
+   "fx_status.magnet": {
+    "frames": [
+     {
+      "key": "fx_status__1",
+      "frame": "magnet_00"
+     },
+     {
+      "key": "fx_status",
+      "frame": "magnet_01"
+     },
+     {
+      "key": "fx_status",
+      "frame": "magnet_02"
+     },
+     {
+      "key": "fx_status",
+      "frame": "magnet_03"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "magnet_04"
+     },
+     {
+      "key": "fx_status",
+      "frame": "magnet_05"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     1512,
+     576
+    ]
+   },
+   "fx_status.shield": {
+    "frames": [
+     {
+      "key": "fx_status__1",
+      "frame": "shield_00"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_01"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_02"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_03"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_04"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_05"
+     }
+    ],
+    "fps": 10,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     536,
+     212
+    ]
+   },
+   "fx_status.shield_break": {
+    "frames": [
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_00"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_01"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_02"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_03"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_04"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "shield_break_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     700,
+     240
+    ]
+   },
+   "fx_status.speed": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "speed_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "speed_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "speed_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "speed_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "speed_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "speed_05"
+     }
+    ],
+    "fps": 14,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     508,
+     176
+    ]
+   },
+   "fx_status.glove_flame": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glove_flame_05"
+     }
+    ],
+    "fps": 12,
+    "loop": true,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     400,
+     136
+    ]
+   },
+   "fx_status.life_burst": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "life_burst_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     464,
+     188
+    ]
+   },
+   "fx_status.run_dust": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "run_dust_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     232,
+     72
+    ]
+   },
+   "fx_status.jump_dust": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "jump_dust_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     320,
+     76
+    ]
+   },
+   "fx_status.landing": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "landing_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "landing_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "landing_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "landing_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "landing_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "landing_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     320,
+     100
+    ]
+   },
+   "fx_status.sparkle": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "sparkle_05"
+     }
+    ],
+    "fps": 18,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     272,
+     64
+    ]
+   },
+   "fx_status.glitch": {
+    "frames": [
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_00"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_01"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_02"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_03"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_04"
+     },
+     {
+      "key": "fx_status__2",
+      "frame": "glitch_05"
+     }
+    ],
+    "fps": 16,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     648,
+     180
+    ]
+   },
+   "fx_status.confetti": {
+    "frames": [
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_00"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_01"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_02"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_03"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_04"
+     },
+     {
+      "key": "fx_status__1",
+      "frame": "confetti_05"
+     }
+    ],
+    "fps": 14,
+    "loop": false,
+    "pivot": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "frameSize": [
+     740,
+     288
+    ]
+   }
+  },
+  "targetHeight": {
+   "magnet": 520,
+   "shield": 200,
+   "shield_break": 220,
+   "speed": 150,
+   "glove_flame": 110,
+   "life_burst": 150,
+   "run_dust": 50,
+   "jump_dust": 60,
+   "landing": 70,
+   "sparkle": 50,
+   "glitch": 160,
+   "confetti": 260
+  },
+  "pivot": "center",
+  "facing": "left"
+ }
+}
