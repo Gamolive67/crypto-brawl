@@ -1,0 +1,582 @@
+[
+  {
+    "id": "coins_line",
+    "minDist": 0,
+    "weight": 2,
+    "length": 520,
+    "items": [
+      {
+        "t": "coinLine",
+        "dx": 20,
+        "n": 9,
+        "gap": 50,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "barrier_arc",
+    "minDist": 0,
+    "weight": 3,
+    "length": 700,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 300
+      },
+      {
+        "t": "coinArc",
+        "dx": 170,
+        "n": 7,
+        "gap": 36,
+        "peak": 150,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "two_barriers",
+    "minDist": 0,
+    "weight": 3,
+    "length": 1000,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 250
+      },
+      {
+        "t": "barrier",
+        "dx": 760
+      },
+      {
+        "t": "coinArc",
+        "dx": 120,
+        "n": 7,
+        "gap": 36,
+        "peak": 150,
+        "y": 500
+      },
+      {
+        "t": "coinArc",
+        "dx": 630,
+        "n": 7,
+        "gap": 36,
+        "peak": 150,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "crate_punch",
+    "minDist": 0,
+    "weight": 2,
+    "length": 700,
+    "items": [
+      {
+        "t": "crate",
+        "dx": 280
+      },
+      {
+        "t": "coinLine",
+        "dx": 420,
+        "n": 6,
+        "gap": 48,
+        "y": 490
+      }
+    ]
+  },
+  {
+    "id": "ghost_intro",
+    "minDist": 0,
+    "weight": 3,
+    "length": 760,
+    "items": [
+      {
+        "t": "ghost",
+        "dx": 420
+      },
+      {
+        "t": "coinLine",
+        "dx": 60,
+        "n": 6,
+        "gap": 50,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "barrier_crate",
+    "minDist": 0,
+    "weight": 2,
+    "length": 1000,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 250
+      },
+      {
+        "t": "crate",
+        "dx": 720
+      },
+      {
+        "t": "coinArc",
+        "dx": 130,
+        "n": 7,
+        "gap": 36,
+        "peak": 150,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "ghost_barrier",
+    "minDist": 0,
+    "weight": 2,
+    "length": 1000,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 300
+      },
+      {
+        "t": "ghost",
+        "dx": 800
+      },
+      {
+        "t": "coinArc",
+        "dx": 180,
+        "n": 7,
+        "gap": 36,
+        "peak": 150,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "crate_pair",
+    "minDist": 0,
+    "weight": 1,
+    "length": 900,
+    "items": [
+      {
+        "t": "crate",
+        "dx": 250
+      },
+      {
+        "t": "crate",
+        "dx": 650
+      },
+      {
+        "t": "coinLine",
+        "dx": 350,
+        "n": 4,
+        "gap": 50,
+        "y": 490
+      }
+    ]
+  },
+  {
+    "id": "sign_run",
+    "minDist": 300,
+    "weight": 2,
+    "length": 850,
+    "items": [
+      {
+        "t": "sign",
+        "dx": 300
+      },
+      {
+        "t": "coinLine",
+        "dx": 200,
+        "n": 8,
+        "gap": 40,
+        "y": 510
+      }
+    ]
+  },
+  {
+    "id": "goblin_1",
+    "minDist": 300,
+    "weight": 3,
+    "length": 800,
+    "items": [
+      {
+        "t": "goblin",
+        "dx": 450
+      },
+      {
+        "t": "coinLine",
+        "dx": 60,
+        "n": 5,
+        "gap": 50,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "goblin_barrier",
+    "minDist": 300,
+    "weight": 2,
+    "length": 1100,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 250
+      },
+      {
+        "t": "goblin",
+        "dx": 850
+      }
+    ]
+  },
+  {
+    "id": "platform_coins",
+    "minDist": 300,
+    "weight": 3,
+    "length": 900,
+    "items": [
+      {
+        "t": "platform",
+        "dx": 200,
+        "mid": 1
+      },
+      {
+        "t": "coinLine",
+        "dx": 230,
+        "n": 6,
+        "gap": 50,
+        "y": 330
+      }
+    ]
+  },
+  {
+    "id": "platform_over_barrier",
+    "minDist": 300,
+    "weight": 2,
+    "length": 1000,
+    "items": [
+      {
+        "t": "platform",
+        "dx": 200,
+        "mid": 1
+      },
+      {
+        "t": "barrier",
+        "dx": 420
+      },
+      {
+        "t": "coinLine",
+        "dx": 260,
+        "n": 5,
+        "gap": 50,
+        "y": 330
+      }
+    ]
+  },
+  {
+    "id": "gem_arc",
+    "minDist": 300,
+    "weight": 1,
+    "length": 800,
+    "items": [
+      {
+        "t": "gem",
+        "dx": 320,
+        "y": 300
+      },
+      {
+        "t": "coinArc",
+        "dx": 180,
+        "n": 9,
+        "gap": 40,
+        "peak": 200,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "hover_gem",
+    "minDist": 300,
+    "weight": 1,
+    "length": 900,
+    "items": [
+      {
+        "t": "hover",
+        "dx": 280
+      },
+      {
+        "t": "gem",
+        "dx": 330,
+        "y": 280
+      }
+    ]
+  },
+  {
+    "id": "sign_barrier",
+    "minDist": 300,
+    "weight": 2,
+    "length": 1100,
+    "items": [
+      {
+        "t": "sign",
+        "dx": 300
+      },
+      {
+        "t": "barrier",
+        "dx": 850
+      }
+    ]
+  },
+  {
+    "id": "powerup_float",
+    "minDist": 300,
+    "weight": 1,
+    "length": 700,
+    "items": [
+      {
+        "t": "powerup",
+        "dx": 380,
+        "y": 400
+      },
+      {
+        "t": "coinLine",
+        "dx": 60,
+        "n": 5,
+        "gap": 50,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "bear_1",
+    "minDist": 600,
+    "weight": 3,
+    "length": 900,
+    "items": [
+      {
+        "t": "bear",
+        "dx": 520
+      }
+    ]
+  },
+  {
+    "id": "bear_barrier",
+    "minDist": 600,
+    "weight": 2,
+    "length": 1200,
+    "items": [
+      {
+        "t": "barrier",
+        "dx": 250
+      },
+      {
+        "t": "bear",
+        "dx": 900
+      }
+    ]
+  },
+  {
+    "id": "spikes_1",
+    "minDist": 600,
+    "weight": 3,
+    "length": 800,
+    "items": [
+      {
+        "t": "spikes",
+        "dx": 320
+      },
+      {
+        "t": "coinArc",
+        "dx": 190,
+        "n": 7,
+        "gap": 36,
+        "peak": 140,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "barrel_1",
+    "minDist": 600,
+    "weight": 3,
+    "length": 800,
+    "items": [
+      {
+        "t": "barrel",
+        "dx": 350
+      },
+      {
+        "t": "coinLine",
+        "dx": 500,
+        "n": 5,
+        "gap": 50,
+        "y": 490
+      }
+    ]
+  },
+  {
+    "id": "barrel_goblin",
+    "minDist": 600,
+    "weight": 2,
+    "length": 1100,
+    "items": [
+      {
+        "t": "barrel",
+        "dx": 250
+      },
+      {
+        "t": "goblin",
+        "dx": 800
+      }
+    ]
+  },
+  {
+    "id": "spikes_barrier",
+    "minDist": 600,
+    "weight": 2,
+    "length": 1100,
+    "items": [
+      {
+        "t": "spikes",
+        "dx": 250
+      },
+      {
+        "t": "barrier",
+        "dx": 780
+      }
+    ]
+  },
+  {
+    "id": "mystery_plat",
+    "minDist": 600,
+    "weight": 3,
+    "length": 1000,
+    "items": [
+      {
+        "t": "platform",
+        "dx": 220,
+        "mid": 1
+      },
+      {
+        "t": "mystery",
+        "dx": 330,
+        "y": 190
+      },
+      {
+        "t": "coinLine",
+        "dx": 250,
+        "n": 4,
+        "gap": 50,
+        "y": 330
+      }
+    ]
+  },
+  {
+    "id": "mine_1",
+    "minDist": 800,
+    "weight": 3,
+    "length": 900,
+    "items": [
+      {
+        "t": "mine",
+        "dx": 520
+      },
+      {
+        "t": "coinLine",
+        "dx": 100,
+        "n": 5,
+        "gap": 50,
+        "y": 500
+      }
+    ]
+  },
+  {
+    "id": "mine_ghost",
+    "minDist": 800,
+    "weight": 2,
+    "length": 1150,
+    "items": [
+      {
+        "t": "mine",
+        "dx": 320
+      },
+      {
+        "t": "ghost",
+        "dx": 850
+      }
+    ]
+  },
+  {
+    "id": "mine_platform",
+    "minDist": 800,
+    "weight": 1,
+    "length": 1000,
+    "items": [
+      {
+        "t": "platform",
+        "dx": 220,
+        "mid": 1
+      },
+      {
+        "t": "mineStatic",
+        "dx": 380,
+        "y": 380
+      },
+      {
+        "t": "coinLine",
+        "dx": 250,
+        "n": 3,
+        "gap": 50,
+        "y": 330
+      }
+    ]
+  },
+  {
+    "id": "phantom_1",
+    "minDist": 1500,
+    "weight": 3,
+    "length": 950,
+    "items": [
+      {
+        "t": "phantom",
+        "dx": 420
+      }
+    ]
+  },
+  {
+    "id": "phantom_goblin",
+    "minDist": 1500,
+    "weight": 2,
+    "length": 1250,
+    "items": [
+      {
+        "t": "phantom",
+        "dx": 320
+      },
+      {
+        "t": "goblin",
+        "dx": 900
+      }
+    ]
+  },
+  {
+    "id": "mixed_hard",
+    "minDist": 1200,
+    "weight": 2,
+    "length": 1500,
+    "items": [
+      {
+        "t": "spikes",
+        "dx": 250
+      },
+      {
+        "t": "goblin",
+        "dx": 760
+      },
+      {
+        "t": "ghost",
+        "dx": 1260
+      }
+    ]
+  }
+]
