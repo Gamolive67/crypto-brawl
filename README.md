@@ -37,3 +37,6 @@ Optional hero art: `assets/processed/hero/mascot_hero.webp`.
 - Assumed pickups powerups_00..05 = magnet, speed, shield, glove, life, star; mystery open frames 4-7; spikes dangerous on frames 3-5; break frames = frames 1-5.
 - Not drawn separately: meter_empty, slider, plus_normal, pause_badge, boss_bar_60/30, obstacles.hover. Boss carpet is a generated texture.
 - Missions / shop / modes are placeholders. Extra avatars are initials circles. Name edit uses window.prompt.
+
+---
+_Commit history was imported on 2026-12-21; commit dates follow file last-modified dates._
